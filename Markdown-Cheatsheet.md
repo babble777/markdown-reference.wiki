@@ -409,4 +409,4 @@ Referencing a bug by #bugID in your git commit links it to the slip. For example
 
 ---
 
-License: [CC-BY](https://creativecommons.org/licenses/by/3.0/)
+License: [CC-BY](https://creativecommons.org/licenses/by/3.0/) Adam Pritchard https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
